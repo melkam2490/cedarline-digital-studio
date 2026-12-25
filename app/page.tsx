@@ -496,7 +496,17 @@ export default function Home() {
               }
             );
 
-            const result = await response.json();
+            const responseText = await response.text();
+
+let result;
+
+try {
+  result = JSON.parse(responseText);
+} catch {
+  throw new Error(
+    `Server returned a non-JSON response. HTTP status: ${response.status}. Please check the backend.`
+  );
+}
 
             if (!response.ok) {
               throw new Error(
