@@ -147,6 +147,7 @@ REST_FRAMEWORK = {
 }
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
+    "https://cedarline-digital-studio.vercel.app",
     "https://cedarlinetechsolutions.com",
     "https://www.cedarlinetechsolutions.com",
 ]
